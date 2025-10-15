@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "ObjectId",
+    "name": "John Perez",
+    "address": {
+      "street": "Right Street",
+      "number": 123,
+      "city": "Barcelona",
+      "postal_code": "08001"
+    },
+    "phone": "678921235",
+    "email": "john@email.com",
+    "registration_date": "2023-09-23T00:00:00Z",
+    "referred_by": null
+  }
+]
