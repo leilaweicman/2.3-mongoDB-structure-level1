@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "ObjectId",
+    "customer_id": "ObjectId",
+    "employee_id": "ObjectId",
+    "sale_date": "2024-10-14T16:30:00Z",
+    "details": [
+      {
+        "glass_id": "ObjectId",
+        "quantity": 1,
+        "unit_price": 127.0
+      }
+    ]
+  }
+]
