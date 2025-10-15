@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "ObjectId",
+    "name": "OptiDistributions Ltd.",
+    "address": {
+      "street": "Main Street",
+      "number": 45,
+      "city": "Barcelona",
+      "postal_code": "08014",
+      "country": "Spain"
+    },
+    "phone": "933456789",
+    "fax": "933456780",
+    "vat_number": "B12345678"
+  }
+]
