@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "ObjectId",
+    "brand": "Ray-Ban",
+    "graduation": { "left": 2.3, "right": 2.0 },
+    "lens_color": { "left": "grey", "right": "grey" },
+    "frame_type": "metallic",
+    "frame_color": "silver",
+    "price": 127.0,
+    "supplier_id": "ObjectId"
+  }
+]
