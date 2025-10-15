@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "ObjectId",
+    "name": "Maria Lopez",
+    "phone": "612345678",
+    "email": "maria@culdampolla.com"
+  },
+  {
+    "_id": "ObjectId",
+    "name": "Luis Torres",
+    "phone": "698765432",
+    "email": "luis@culdampolla.com"
+  }
+]
