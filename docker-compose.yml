@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   mongo:
     image: mongo:latest
@@ -11,8 +9,8 @@ services:
     ports:
       - "27018:27017"
     volumes:
-      - ./mongo-init:/docker-entrypoint-initdb.d
-      - ./data:/data/db
+      - ./docker/mongo-init:/docker-entrypoint-initdb.d
+      - ./docker/data:/data/db
 
   mongo-express:
     image: mongo-express:latest
