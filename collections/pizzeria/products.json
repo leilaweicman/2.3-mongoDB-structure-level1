@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Pizza Margherita",
+    "description": "Classic pizza with mozzarella, tomato sauce, and basil",
+    "image": "margherita.png",
+    "price": 8.0,
+    "type": "pizza",
+    "category_id": null
+  },
+  {
+    "name": "Cheese Hamburger",
+    "description": "Beef patty with cheese, lettuce, and tomato",
+    "image": "cheeseburger.png",
+    "price": 6.0,
+    "type": "burger",
+    "category_id": null
+  },
+  {
+    "name": "Coke",
+    "description": "Refreshing soft drink",
+    "image": "coke.png",
+    "price": 2.5,
+    "type": "drink",
+    "category_id": null
+  }
+]

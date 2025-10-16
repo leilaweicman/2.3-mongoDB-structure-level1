@@ -1,0 +1,6 @@
+[
+  {
+    "delivery_date": { "$date": "2024-10-15T18:30:00Z" },
+    "delivery_employee_id": null
+  }
+]

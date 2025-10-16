@@ -1,0 +1,18 @@
+[
+  {
+    "first_name": "Maria",
+    "last_name": "Lopez",
+    "tax_id": "X1234567T",
+    "phone": "611223344",
+    "employee_role": "cook",
+    "store_id": null
+  },
+  {
+    "first_name": "Luis",
+    "last_name": "Torres",
+    "tax_id": "Y9876543Z",
+    "phone": "677889900",
+    "employee_role": "delivery",
+    "store_id": null
+  }
+]

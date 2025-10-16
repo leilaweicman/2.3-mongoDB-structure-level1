@@ -1,0 +1,30 @@
+[
+  {
+    "order_date": { "$date": "2024-10-15T18:00:00Z" },
+    "order_type": "delivery",
+    "total_price": 61.0,
+    "customer_id": null,
+    "store_id": null,
+    "delivery": {
+      "delivery_date": { "$date": "2024-10-15T18:30:00Z" },
+      "delivery_employee_id": null
+    },
+    "details": [
+      {
+        "product_id": null,
+        "quantity": 2,
+        "unit_price": 8.0
+      },
+      {
+        "product_id": null,
+        "quantity": 1,
+        "unit_price": 6.0
+      },
+      {
+        "product_id": null,
+        "quantity": 2,
+        "unit_price": 2.0
+      }
+    ]
+  }
+]
